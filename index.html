@@ -1,0 +1,1093 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+    <!-- SEO METADADOS - EDITAR AQUI PARA OTIMIZAÇÃO DE BUSCA -->
+    <title>Atelier Kamali's | Velas Aromáticas, Sabonetes e Escalda-pés Artesanais</title>
+    <meta name="description"
+        content="Transforme seus momentos com velas aromáticas, sabonetes artesanais e escalda-pés premium. Feitos à mão com ingredientes selecionados para o seu bem-estar.">
+    <meta name="keywords"
+        content="velas aromáticas, sabonetes artesanais, escalda-pés, bem-estar, autocuidado, aromaterapia, produtos naturais, feito à mão">
+    <meta name="author" content="Aura Aromas">
+
+    <!-- Open Graph para compartilhamento em Redes Sociais (Instagram, WhatsApp, Facebook) -->
+    <meta property="og:title" content="Atelier Kamali's | Aromas Artesanais que Acolhem">
+    <meta property="og:description"
+        content="Produtos artesanais aromáticos feitos com cera vegetal e óleos essenciais. Encomende o seu kit de autocuidado pelo WhatsApp.">
+    <meta property="og:image" content="assets/images/hero_candles.png">
+    <meta property="og:url" content="https://www.atelierkamali's.com.br">
+    <meta property="og:type" content="website">
+
+    <!-- Google Fonts - Fontes Premium Elegantes (Cormorant Garamond para títulos, Montserrat para corpo) -->
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link
+        href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:ital,wght@0,300;0,400;0,500;0,600;0,700;1,400&family=Montserrat:wght@300;400;500;600;700&display=swap"
+        rel="stylesheet">
+
+    <!-- CSS Principal -->
+    <link rel="stylesheet" href="css/style.css">
+</head>
+
+<body>
+
+    <!-- ==========================================
+         CABEÇALHO E NAVEGAÇÃO
+         ========================================== -->
+    <header class="main-header">
+        <div class="container header-container">
+            <!-- LOGO DA MARCA -->
+            <a href="#" class="logo">
+                <span class="logo-text">Atelier</span>
+                <span class="logo-subtext">Kamali's</span>
+            </a>
+
+            <!-- MENU DE NAVEGAÇÃO DESKTOP -->
+            <nav class="nav-menu" id="navMenu">
+                <ul>
+                    <li><a href="#" class="nav-link active">Início</a></li>
+                    <li><a href="#beneficios" class="nav-link">Benefícios</a></li>
+                    <li><a href="#produtos" class="nav-link">Produtos</a></li>
+                    <li><a href="#sobre" class="nav-link">Sobre</a></li>
+                    <li><a href="#depoimentos" class="nav-link">Depoimentos</a></li>
+                    <li><a href="#faq" class="nav-link">FAQ</a></li>
+                    <li><a href="#contato" class="nav-link">Contato</a></li>
+                </ul>
+            </nav>
+
+            <!-- CONTATO E CARRINHO HEADER -->
+            <div class="header-actions">
+                <a href="tel:+5553981030106" class="header-phone-link" title="Ligar para o Ateliê">
+                    <span class="contact-icon">📞</span>
+                    <span class="contact-text">(53) 98103-0106</span>
+                </a>
+                <a href="https://wa.me/5553981030106?text=Ol%C3%A1!%20Gostaria%20de%20tirar%20uma%20d%C3%BAvida%20sobre%20os%20produtos."
+                    target="_blank" rel="noopener noreferrer" class="header-whatsapp-link" title="Chamar no WhatsApp">
+                    <svg viewBox="0 0 24 24" width="18" height="18" fill="currentColor" style="vertical-align: middle;">
+                        <path
+                            d="M12.031 6.172c-3.181 0-5.767 2.586-5.768 5.766-.001 1.298.432 2.502 1.162 3.473L6.5 17.5l2.174-.919c.95.59 2.072.94 3.279.94 3.181 0 5.767-2.587 5.768-5.766 0-3.181-2.587-5.766-5.69-5.583zm3.433 7.828c-.144.405-.838.748-1.162.795-.29.043-.665.072-1.071-.058-.261-.087-.594-.188-1.013-.376-1.78-.81-2.91-2.619-2.997-2.735-.087-.115-.709-.941-.709-1.794 0-.854.448-1.273.608-1.447.159-.174.347-.217.463-.217h.333c.101 0 .246-.043.376.275.145.347.492 1.187.535 1.274.043.087.072.188.014.304-.058.116-.116.188-.231.318-.116.13-.246.29-.347.391-.116.115-.231.246-.101.463.13.217.579.955 1.245 1.549.854.767 1.577 1.013 1.809 1.129.231.116.362.101.506-.058.145-.159.622-.724.796-.969.174-.246.347-.203.579-.116.231.087 1.476.695 1.737.825.261.13.434.203.492.304.058.101.058.593-.086.998z" />
+                    </svg>
+                </a>
+                <button class="cart-toggle-btn" id="cartToggleBtn" aria-label="Abrir Carrinho">
+                    <span class="cart-icon">🛒</span>
+                    <span class="cart-badge" id="cartBadge">0</span>
+                </button>
+            </div>
+
+            <!-- BOTÃO MENU MOBILE (HAMBÚRGUER) -->
+            <button class="mobile-menu-toggle" id="menuToggle" aria-label="Abrir Menu">
+                <span class="bar"></span>
+                <span class="bar"></span>
+                <span class="bar"></span>
+            </button>
+        </div>
+    </header>
+
+    <main>
+        <!-- ==========================================
+             1. HERO SECTION (BANNER PRINCIPAL)
+             ========================================== -->
+        <section class="hero-section">
+            <div class="hero-bg-overlay"></div>
+            <!-- ALTERAR IMAGEM DE FUNDO DO HERO:
+                 Para trocar a imagem de fundo do banner, substitua o arquivo em 'assets/images/hero_candles.png'
+                 ou altere a classe '.hero-section' no arquivo css/style.css na linha correspondente. -->
+            <div class="container hero-container">
+                <div class="hero-content">
+                    <span class="hero-subtitle">Produtos 100% Artesanais & Veganos</span>
+                    <h1 class="hero-title">Transforme seus momentos com aromas que acolhem.</h1>
+                    <p class="hero-text">Uma coleção exclusiva de velas aromáticas, sabonetes artesanais e escalda-pés
+                        criados para despertar sensações de paz, relaxamento e bem-estar no seu dia a dia.</p>
+                    <div class="hero-buttons">
+                        <!-- Botão CTA principal - Liga diretamente ao WhatsApp via JavaScript -->
+                        <a href="#" class="btn btn-primary btn-whatsapp-cta">
+                            <svg class="icon-svg" viewBox="0 0 24 24" width="20" height="20">
+                                <path fill="currentColor"
+                                    d="M12.031 6.172c-3.181 0-5.767 2.586-5.768 5.766-.001 1.298.432 2.502 1.162 3.473L6.5 17.5l2.174-.919c.95.59 2.072.94 3.279.94 3.181 0 5.767-2.587 5.768-5.766 0-3.181-2.587-5.766-5.69-5.583zm3.433 7.828c-.144.405-.838.748-1.162.795-.29.043-.665.072-1.071-.058-.261-.087-.594-.188-1.013-.376-1.78-.81-2.91-2.619-2.997-2.735-.087-.115-.709-.941-.709-1.794 0-.854.448-1.273.608-1.447.159-.174.347-.217.463-.217h.333c.101 0 .246-.043.376.275.145.347.492 1.187.535 1.274.043.087.072.188.014.304-.058.116-.116.188-.231.318-.116.13-.246.29-.347.391-.116.115-.231.246-.101.463.13.217.579.955 1.245 1.549.854.767 1.577 1.013 1.809 1.129.231.116.362.101.506-.058.145-.159.622-.724.796-.969.174-.246.347-.203.579-.116.231.087 1.476.695 1.737.825.261.13.434.203.492.304.058.101.058.593-.086.998z" />
+                            </svg>
+                            Fazer Pedido pelo WhatsApp
+                        </a>
+                        <a href="#produtos" class="btn btn-secondary">Conhecer Produtos</a>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <!-- ==========================================
+             2. SEÇÃO DE BENEFÍCIOS
+             ========================================== -->
+        <section id="beneficios" class="beneficios-section">
+            <div class="container">
+                <div class="section-header text-center">
+                    <span class="section-tagline">Nossos Valores</span>
+                    <h2 class="section-title">O que torna nossa marca especial</h2>
+                    <div class="title-divider"></div>
+                </div>
+
+                <div class="beneficios-grid">
+                    <!-- Benefício 1 -->
+                    <div class="beneficio-card animate-on-scroll">
+                        <div class="beneficio-icon">
+                            <!-- Ícone: Mão cuidando do produto / Produção Artesanal -->
+                            <svg viewBox="0 0 24 24" width="40" height="40">
+                                <path fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round"
+                                    stroke-linejoin="round"
+                                    d="M12 22c5.523 0 10-4.477 10-10S17.523 2 12 2 2 6.477 2 12s4.477 10 10 10zM12 6v6l4 2" />
+                            </svg>
+                        </div>
+                        <h3>Produção Artesanal</h3>
+                        <p>Cada produto é feito à mão individualmente, garantindo exclusividade, carinho e total
+                            controle de qualidade em cada detalhe.</p>
+                    </div>
+
+                    <!-- Benefício 2 -->
+                    <div class="beneficio-card animate-on-scroll">
+                        <div class="beneficio-icon">
+                            <!-- Ícone: Folha / Ingredientes Selecionados -->
+                            <svg viewBox="0 0 24 24" width="40" height="40">
+                                <path fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round"
+                                    stroke-linejoin="round" d="M12 3v18M5 12h14M8.5 5.5l7 13M15.5 5.5l-7 13" />
+                            </svg>
+                        </div>
+                        <h3>Ingredientes Selecionados</h3>
+                        <p>Utilizamos cera de coco 100% vegetal, pavios de algodão e madeira, extratos botânicos e as
+                            melhores essências livres de ftalatos.</p>
+                    </div>
+
+                    <!-- Benefício 3 -->
+                    <div class="beneficio-card animate-on-scroll">
+                        <div class="beneficio-icon">
+                            <!-- Ícone: Aroma / Aromas Exclusivos -->
+                            <svg viewBox="0 0 24 24" width="40" height="40">
+                                <path fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round"
+                                    stroke-linejoin="round" d="M9 12a3 3 0 1 0 6 0M12 3v3M12 18v3M3 12h3M18 12h3" />
+                            </svg>
+                        </div>
+                        <h3>Aromas Exclusivos</h3>
+                        <p>Combinações olfativas harmoniosas desenvolvidas para induzir sentimentos de paz, foco,
+                            aconchego ou relaxamento profundo.</p>
+                    </div>
+
+                    <!-- Benefício 4 -->
+                    <div class="beneficio-card animate-on-scroll">
+                        <div class="beneficio-icon">
+                            <!-- Ícone: Coração / Entrega com Carinho -->
+                            <svg viewBox="0 0 24 24" width="40" height="40">
+                                <path fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round"
+                                    stroke-linejoin="round"
+                                    d="M12 21.35l-1.45-1.32C5.4 15.36 2 12.28 2 8.5 2 5.42 4.42 3 7.5 3c1.74 0 3.41.81 4.5 2.09C13.09 3.81 14.76 3 16.5 3 19.58 3 22 5.42 22 8.5c0 3.78-3.4 6.86-8.55 11.54L12 21.35z" />
+                            </svg>
+                        </div>
+                        <h3>Entrega com Carinho</h3>
+                        <p>Sua encomenda é embalada com materiais ecológicos, perfumada e acompanhada de um bilhete
+                            personalizado escrito à mão.</p>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <!-- ==========================================
+             3. SEÇÃO DE PRODUTOS (COM FILTRO EM ABAS)
+             ========================================== -->
+        <section id="produtos" class="produtos-section">
+            <div class="container">
+                <div class="section-header text-center">
+                    <span class="section-tagline">Conheça Nossos Mimos</span>
+                    <h2 class="section-title">Coleções Especiais</h2>
+                    <div class="title-divider"></div>
+                    <p class="section-desc">Escolha os itens que deseja e finalize seu pedido diretamente pelo WhatsApp.
+                        Criamos também kits sob medida para presentes e lembrancinhas.</p>
+                </div>
+
+                <!-- Abas de Filtro de Categorias -->
+                <div class="produtos-tabs">
+                    <button class="tab-btn active" data-target="todas">Todos os Produtos</button>
+                    <button class="tab-btn" data-target="velas">Velas Aromáticas</button>
+                    <button class="tab-btn" data-target="sabonetes">Sabonetes Artesanais</button>
+                    <button class="tab-btn" data-target="escalda-pes">Escalda-pés</button>
+                </div>
+
+                <!-- Grid de Exibição dos Produtos -->
+                <div class="produtos-grid" id="produtosGrid">
+
+                    <!-- ==========================================
+                         CATEGORIA: VELAS AROMÁTICAS
+                         ========================================== -->
+
+                    <!-- Produto 1: Vela Lavanda -->
+                    <div class="produto-card animate-on-scroll" data-categoria="velas">
+                        <div class="produto-img-container">
+                            <!-- ALTERAR IMAGEM: Substitua a imagem abaixo por um arquivo de sua preferência em assets/images -->
+                            <img src="assets/images/product_candle.png" alt="Vela Aromática de Lavanda & Vanilla"
+                                class="produto-img" loading="lazy">
+                            <span class="tag-produto">Mais Vendido</span>
+                        </div>
+                        <div class="produto-info">
+                            <h3 class="produto-nome">Vela Lavanda & Vanilla</h3> <!-- ALTERAR NOME DO PRODUTO -->
+                            <p class="produto-desc">Acalma a mente e cria uma atmosfera de paz, equilíbrio e relaxamento
+                                profundo para o seu ritual noturno.</p> <!-- ALTERAR DESCRIÇÃO -->
+                            <div class="produto-meta">
+                                <span class="produto-preco">R$ 65,90</span> <!-- ALTERAR PREÇO -->
+                                <span class="produto-tamanho">140g</span>
+                            </div>
+                            <div class="produto-actions">
+                                <button class="btn btn-card-whatsapp" data-produto="Vela Lavanda & Vanilla">
+                                    Pedir pelo WhatsApp
+                                </button>
+                                <button class="btn btn-add-to-cart" data-nome="Vela Lavanda & Vanilla"
+                                    data-preco="65.90" data-img="assets/images/product_candle.png" data-tamanho="140g">
+                                    Adicionar ao Carrinho
+                                </button>
+                            </div>
+                        </div>
+                    </div>
+
+                    <!-- Produto 2: Vela Alecrim -->
+                    <div class="produto-card animate-on-scroll" data-categoria="velas">
+                        <div class="produto-img-container">
+                            <!-- ALTERAR IMAGEM -->
+                            <img src="assets/images/product_candle.png"
+                                alt="Vela Aromática de Alecrim & Limão Siciliano" class="produto-img" loading="lazy">
+                        </div>
+                        <div class="produto-info">
+                            <h3 class="produto-nome">Vela Alecrim & Limão</h3> <!-- ALTERAR NOME DO PRODUTO -->
+                            <p class="produto-desc">Traz frescor e vitalidade ao ambiente. Estimula a concentração, o
+                                foco e revigora os sentidos durante o dia.</p> <!-- ALTERAR DESCRIÇÃO -->
+                            <div class="produto-meta">
+                                <span class="produto-preco">R$ 65,90</span> <!-- ALTERAR PREÇO -->
+                                <span class="produto-tamanho">140g</span>
+                            </div>
+                            <div class="produto-actions">
+                                <button class="btn btn-card-whatsapp" data-produto="Vela Alecrim & Limão">
+                                    Pedir pelo WhatsApp
+                                </button>
+                                <button class="btn btn-add-to-cart" data-nome="Vela Alecrim & Limão" data-preco="65.90"
+                                    data-img="assets/images/product_candle.png" data-tamanho="140g">
+                                    Adicionar ao Carrinho
+                                </button>
+                            </div>
+                        </div>
+                    </div>
+
+                    <!-- Produto 3: Vela Canela -->
+                    <div class="produto-card animate-on-scroll" data-categoria="velas">
+                        <div class="produto-img-container">
+                            <!-- ALTERAR IMAGEM -->
+                            <img src="assets/images/product_candle.png" alt="Vela Aromática de Canela & Especiarias"
+                                class="produto-img" loading="lazy">
+                            <span class="tag-produto">Edição Limitada</span>
+                        </div>
+                        <div class="produto-info">
+                            <h3 class="produto-nome">Vela Canela & Especiarias</h3> <!-- ALTERAR NOME DO PRODUTO -->
+                            <p class="produto-desc">Aroma quente, marcante e estimulante. Perfeito para criar um
+                                ambiente acolhedor, romântico e aconchegante.</p> <!-- ALTERAR DESCRIÇÃO -->
+                            <div class="produto-meta">
+                                <span class="produto-preco">R$ 69,90</span> <!-- ALTERAR PREÇO -->
+                                <span class="produto-tamanho">140g</span>
+                            </div>
+                            <div class="produto-actions">
+                                <button class="btn btn-card-whatsapp" data-produto="Vela Canela & Especiarias">
+                                    Pedir pelo WhatsApp
+                                </button>
+                                <button class="btn btn-add-to-cart" data-nome="Vela Canela & Especiarias"
+                                    data-preco="69.90" data-img="assets/images/product_candle.png" data-tamanho="140g">
+                                    Adicionar ao Carrinho
+                                </button>
+                            </div>
+                        </div>
+                    </div>
+
+                    <!-- ==========================================
+                         CATEGORIA: SABONETES ARTESANAIS
+                         ========================================== -->
+
+                    <!-- Produto 4: Sabonete Argila Rosa -->
+                    <div class="produto-card animate-on-scroll" data-categoria="sabonetes">
+                        <div class="produto-img-container">
+                            <!-- ALTERAR IMAGEM -->
+                            <img src="assets/images/product_soap.png" alt="Sabonete de Argila Rosa & Lavanda"
+                                class="produto-img" loading="lazy">
+                        </div>
+                        <div class="produto-info">
+                            <h3 class="produto-nome">Sabonete Argila Rosa</h3> <!-- ALTERAR NOME DO PRODUTO -->
+                            <p class="produto-desc">Limpa suavemente enquanto hidrata e acalma peles delicadas.
+                                Enriquecido com óleos essenciais puros.</p> <!-- ALTERAR DESCRIÇÃO -->
+                            <div class="produto-meta">
+                                <span class="produto-preco">R$ 24,90</span> <!-- ALTERAR PREÇO -->
+                                <span class="produto-tamanho">100g</span>
+                            </div>
+                            <div class="produto-actions">
+                                <button class="btn btn-card-whatsapp" data-produto="Sabonete Argila Rosa">
+                                    Pedir pelo WhatsApp
+                                </button>
+                                <button class="btn btn-add-to-cart" data-nome="Sabonete Argila Rosa" data-preco="24.90"
+                                    data-img="assets/images/product_soap.png" data-tamanho="100g">
+                                    Adicionar ao Carrinho
+                                </button>
+                            </div>
+                        </div>
+                    </div>
+
+                    <!-- Produto 5: Sabonete Mel e Aveia -->
+                    <div class="produto-card animate-on-scroll" data-categoria="sabonetes">
+                        <div class="produto-img-container">
+                            <!-- ALTERAR IMAGEM -->
+                            <img src="assets/images/product_soap.png" alt="Sabonete Artesanal de Mel & Aveia"
+                                class="produto-img" loading="lazy">
+                            <span class="tag-produto">Nutritivo</span>
+                        </div>
+                        <div class="produto-info">
+                            <h3 class="produto-nome">Sabonete Mel & Aveia</h3> <!-- ALTERAR NOME DO PRODUTO -->
+                            <p class="produto-desc">Leve esfoliação natural que remove células mortas e nutre a pele
+                                profundamente, deixando-a sedosa.</p> <!-- ALTERAR DESCRIÇÃO -->
+                            <div class="produto-meta">
+                                <span class="produto-preco">R$ 22,90</span> <!-- ALTERAR PREÇO -->
+                                <span class="produto-tamanho">100g</span>
+                            </div>
+                            <div class="produto-actions">
+                                <button class="btn btn-card-whatsapp" data-produto="Sabonete Mel & Aveia">
+                                    Pedir pelo WhatsApp
+                                </button>
+                                <button class="btn btn-add-to-cart" data-nome="Sabonete Mel & Aveia" data-preco="22.90"
+                                    data-img="assets/images/product_soap.png" data-tamanho="100g">
+                                    Adicionar ao Carrinho
+                                </button>
+                            </div>
+                        </div>
+                    </div>
+
+                    <!-- Produto 6: Sabonete Calêndula -->
+                    <div class="produto-card animate-on-scroll" data-categoria="sabonetes">
+                        <div class="produto-img-container">
+                            <!-- ALTERAR IMAGEM -->
+                            <img src="assets/images/product_soap.png" alt="Sabonete de Calêndula & Camomila"
+                                class="produto-img" loading="lazy">
+                        </div>
+                        <div class="produto-info">
+                            <h3 class="produto-nome">Sabonete Calêndula & Camomila</h3> <!-- ALTERAR NOME DO PRODUTO -->
+                            <p class="produto-desc">Ação calmante e regeneradora para a pele. Ideal para um banho
+                                relaxante e restaurador após um dia longo.</p> <!-- ALTERAR DESCRIÇÃO -->
+                            <div class="produto-meta">
+                                <span class="produto-preco">R$ 24,90</span> <!-- ALTERAR PREÇO -->
+                                <span class="produto-tamanho">100g</span>
+                            </div>
+                            <div class="produto-actions">
+                                <button class="btn btn-card-whatsapp" data-produto="Sabonete Calêndula & Camomila">
+                                    Pedir pelo WhatsApp
+                                </button>
+                                <button class="btn btn-add-to-cart" data-nome="Sabonete Calêndula & Camomila"
+                                    data-preco="24.90" data-img="assets/images/product_soap.png" data-tamanho="100g">
+                                    Adicionar ao Carrinho
+                                </button>
+                            </div>
+                        </div>
+                    </div>
+
+                    <!-- ==========================================
+                         CATEGORIA: ESCALDA-PÉS
+                         ========================================== -->
+
+                    <!-- Produto 7: Escalda-pés Lavanda -->
+                    <div class="produto-card animate-on-scroll" data-categoria="escalda-pes">
+                        <div class="produto-img-container">
+                            <!-- ALTERAR IMAGEM -->
+                            <img src="assets/images/product_footbath.png" alt="Escalda-pés Relaxante de Lavanda"
+                                class="produto-img" loading="lazy">
+                            <span class="tag-produto">Mais Vendido</span>
+                        </div>
+                        <div class="produto-info">
+                            <h3 class="produto-nome">Escalda-pés Relaxante</h3> <!-- ALTERAR NOME DO PRODUTO -->
+                            <p class="produto-desc">Com sais de Epsom, sal marinho, lavanda desidratada e óleo
+                                essencial. Alivia o inchaço e o estresse dos pés.</p> <!-- ALTERAR DESCRIÇÃO -->
+                            <div class="produto-meta">
+                                <span class="produto-preco">R$ 32,90</span> <!-- ALTERAR PREÇO -->
+                                <span class="produto-tamanho">150g</span>
+                            </div>
+                            <div class="produto-actions">
+                                <button class="btn btn-card-whatsapp" data-produto="Escalda-pés Relaxante">
+                                    Pedir pelo WhatsApp
+                                </button>
+                                <button class="btn btn-add-to-cart" data-nome="Escalda-pés Relaxante" data-preco="32.90"
+                                    data-img="assets/images/product_footbath.png" data-tamanho="150g">
+                                    Adicionar ao Carrinho
+                                </button>
+                            </div>
+                        </div>
+                    </div>
+
+                    <!-- Produto 8: Escalda-pés Alecrim -->
+                    <div class="produto-card animate-on-scroll" data-categoria="escalda-pes">
+                        <div class="produto-img-container">
+                            <!-- ALTERAR IMAGEM -->
+                            <img src="assets/images/product_footbath.png"
+                                alt="Escalda-pés Energizante de Alecrim & Hortelã" class="produto-img" loading="lazy">
+                        </div>
+                        <div class="produto-info">
+                            <h3 class="produto-nome">Escalda-pés Energizante</h3> <!-- ALTERAR NOME DO PRODUTO -->
+                            <p class="produto-desc">Sais e ervas que ativam a circulação, refrescam e promovem uma
+                                deliciosa sensação de renovação de energias.</p> <!-- ALTERAR DESCRIÇÃO -->
+                            <div class="produto-meta">
+                                <span class="produto-preco">R$ 32,90</span> <!-- ALTERAR PREÇO -->
+                                <span class="produto-tamanho">150g</span>
+                            </div>
+                            <div class="produto-actions">
+                                <button class="btn btn-card-whatsapp" data-produto="Escalda-pés Energizante">
+                                    Pedir pelo WhatsApp
+                                </button>
+                                <button class="btn btn-add-to-cart" data-nome="Escalda-pés Energizante"
+                                    data-preco="32.90" data-img="assets/images/product_footbath.png"
+                                    data-tamanho="150g">
+                                    Adicionar ao Carrinho
+                                </button>
+                            </div>
+                        </div>
+                    </div>
+
+                    <!-- Produto 9: Escalda-pés Floral -->
+                    <div class="produto-card animate-on-scroll" data-categoria="escalda-pes">
+                        <div class="produto-img-container">
+                            <!-- ALTERAR IMAGEM -->
+                            <img src="assets/images/product_footbath.png" alt="Escalda-pés Floral de Rosas & Jasmim"
+                                class="produto-img" loading="lazy">
+                        </div>
+                        <div class="produto-info">
+                            <h3 class="produto-nome">Escalda-pés Floral</h3> <!-- ALTERAR NOME DO PRODUTO -->
+                            <p class="produto-desc">Um verdadeiro banho de imersão de pétalas nobres de rosas e
+                                calêndula com óleo essencial de jasmim e gerânio.</p> <!-- ALTERAR DESCRIÇÃO -->
+                            <div class="produto-meta">
+                                <span class="produto-preco">R$ 36,90</span> <!-- ALTERAR PREÇO -->
+                                <span class="produto-tamanho">150g</span>
+                            </div>
+                            <div class="produto-actions">
+                                <button class="btn btn-card-whatsapp" data-produto="Escalda-pés Floral">
+                                    Pedir pelo WhatsApp
+                                </button>
+                                <button class="btn btn-add-to-cart" data-nome="Escalda-pés Floral" data-preco="36.90"
+                                    data-img="assets/images/product_footbath.png" data-tamanho="150g">
+                                    Adicionar ao Carrinho
+                                </button>
+                            </div>
+                        </div>
+                    </div>
+
+                </div>
+            </div>
+        </section>
+
+        <!-- ==========================================
+             4. SOBRE A MARCA (HISTÓRIA)
+             ========================================== -->
+        <section id="sobre" class="sobre-section">
+            <div class="container sobre-container">
+                <div class="sobre-img-block animate-on-scroll">
+                    <!-- ALTERAR IMAGEM SOBRE: Substitua pelo arquivo de foto da artesã ou produção -->
+                    <img src="assets/images/about_brand.png" alt="Produção de Aromas Artesanais" class="sobre-img"
+                        loading="lazy">
+                    <div class="sobre-img-decorator"></div>
+                </div>
+                <div class="sobre-content animate-on-scroll">
+                    <span class="section-tagline">Nossa Essência</span>
+                    <h2 class="section-title">Sobre a Atelier Kamali's</h2>
+                    <div class="title-divider-left"></div>
+
+                    <!-- EDITAR HISTÓRIA E TEXTO DA MARCA -->
+                    <p class="sobre-text highlight-text">
+                        A Atelier Kamali's nasceu do desejo de desacelerar o ritmo cotidiano e resgatar pequenos rituais
+                        diários de conexão, acolhimento e autocuidado.
+                    </p>
+                    <p class="sobre-text">
+                        Fundada em 2023 por Ana, nossa marca é inspirada na natureza e na sabedoria botânica.
+                        Acreditamos que o aroma tem o poder de evocar memórias afetuosas, transformar o humor e trazer
+                        aconchego instantâneo para o lar.
+                    </p>
+                    <p class="sobre-text">
+                        Cada vela é vertida manualmente em cera vegetal biodegradável. Nossos sabonetes e escalda-pés
+                        são enriquecidos com extratos, argilas e óleos essenciais puros, respeitando sua saúde e o meio
+                        ambiente. Um processo inteiramente artesanal feito do início ao fim com muito amor e intenções
+                        positivas.
+                    </p>
+
+                    <div class="sobre-signature">
+                        <p class="signature-name">Ana Carolina Hisse Baptista</p>
+                        <p class="signature-title">Fundadora da Atelier Kamali's</p>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <!-- ==========================================
+             5. SEÇÃO DE DEPOIMENTOS DE CLIENTES
+             ========================================== -->
+        <section id="depoimentos" class="depoimentos-section">
+            <div class="container">
+                <div class="section-header text-center">
+                    <span class="section-tagline">Opinião de Quem Ama</span>
+                    <h2 class="section-title">Depoimentos dos Clientes</h2>
+                    <div class="title-divider"></div>
+                </div>
+
+                <div class="depoimentos-grid">
+                    <!-- Depoimento 1 -->
+                    <div class="depoimento-card animate-on-scroll">
+                        <div class="estrelas">★★★★★</div>
+                        <p class="depoimento-texto">"As velas são simplesmente divinas! A embalagem é de um capricho sem
+                            igual, o aroma de Lavanda e Vanilla se espalha pela casa inteira de forma suave. O pavio de
+                            madeira faz um barulhinho relaxante que eu amo."</p>
+                        <div class="depoimento-autor">
+                            <div class="autor-avatar" style="background-color: #e2d7e5; color: #5a4b5d;">MB</div>
+                            <div class="autor-info">
+                                <h4>Mariana Borges</h4>
+                                <span>São Paulo - SP</span>
+                            </div>
+                        </div>
+                    </div>
+
+                    <!-- Depoimento 2 -->
+                    <div class="depoimento-card animate-on-scroll">
+                        <div class="estrelas">★★★★★</div>
+                        <p class="depoimento-texto">"Estou apaixonada pelo Sabonete de Argila Rosa e pelo Escalda-pés.
+                            Minha pele é super sensível e o sabonete limpou sem ressecar. Fazer o escalda-pés após uma
+                            semana cansativa virou meu ritual sagrado de sexta."</p>
+                        <div class="depoimento-autor">
+                            <div class="autor-avatar" style="background-color: #eddcd2; color: #7f5539;">CS</div>
+                            <div class="autor-info">
+                                <h4>Camila Silva</h4>
+                                <span>Campinas - SP</span>
+                            </div>
+                        </div>
+                    </div>
+
+                    <!-- Depoimento 3 -->
+                    <div class="depoimento-card animate-on-scroll">
+                        <div class="estrelas">★★★★★</div>
+                        <p class="depoimento-texto">"O atendimento é impecável e a entrega foi super rápida. Dava para
+                            sentir o perfume do pacote antes mesmo de abrir. Tudo embalado com um carinho que a gente
+                            quase não vê hoje em dia. Recomendo muito!"</p>
+                        <div class="depoimento-autor">
+                            <div class="autor-avatar" style="background-color: #d8f3dc; color: #1b4332;">LO</div>
+                            <div class="autor-info">
+                                <h4>Letícia Oliveira</h4>
+                                <span>Rio de Janeiro - RJ</span>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <!-- ==========================================
+             6. FAQ (PERGUNTAS FREQUENTES - ACORDEÃO)
+             ========================================== -->
+        <section id="faq" class="faq-section">
+            <div class="container faq-container">
+                <div class="section-header text-center">
+                    <span class="section-tagline">Dúvidas Frequentes</span>
+                    <h2 class="section-title">Perguntas Respondidas</h2>
+                    <div class="title-divider"></div>
+                </div>
+
+                <div class="faq-accordion">
+                    <!-- Item FAQ 1 -->
+                    <div class="faq-item active">
+                        <button class="faq-question">
+                            <span>Como posso fazer um pedido?</span>
+                            <span class="faq-icon"></span>
+                        </button>
+                        <div class="faq-answer">
+                            <p>É super simples! Ao clicar em qualquer botão de pedido no nosso site, você será
+                                direcionado para o nosso WhatsApp com uma mensagem personalizada do produto que
+                                escolheu. Lá, nós finalizaremos os dados de entrega e a forma de pagamento de maneira
+                                rápida e segura.</p>
+                        </div>
+                    </div>
+
+                    <!-- Item FAQ 2 -->
+                    <div class="faq-item">
+                        <button class="faq-question">
+                            <span>Quais são as formas de pagamento aceitas?</span>
+                            <span class="faq-icon"></span>
+                        </button>
+                        <div class="faq-answer">
+                            <p>Aceitamos pagamentos via PIX (com desconto de 5%), transferências bancárias ou cartões de
+                                crédito (com opção de parcelamento em até 3x sem juros nos kits).</p>
+                        </div>
+                    </div>
+
+                    <!-- Item FAQ 3 -->
+                    <div class="faq-item">
+                        <button class="faq-question">
+                            <span>Vocês enviam para todo o Brasil? Qual o frete?</span>
+                            <span class="faq-icon"></span>
+                        </button>
+                        <div class="faq-answer">
+                            <p>Sim! Enviamos para todo o Brasil via Correios (SEDEX ou PAC) e também através de
+                                transportadoras parceiras. O frete é calculado de acordo com o seu CEP. Oferecemos
+                                entrega expressa via motoboy para compras na nossa cidade (consultar taxa de entrega no
+                                WhatsApp).</p>
+                        </div>
+                    </div>
+
+                    <!-- Item FAQ 4 -->
+                    <div class="faq-item">
+                        <button class="faq-question">
+                            <span>Os produtos são 100% naturais?</span>
+                            <span class="faq-icon"></span>
+                        </button>
+                        <div class="faq-answer">
+                            <p>Sim! Nossas velas utilizam cera 100% vegetal (mix de coco, palma e arroz), pavios de
+                                algodão ou madeira e essências premium de alto desempenho e não tóxicas. Nossos
+                                sabonetes e escalda-pés contam apenas com ingredientes botânicos naturais, argilas
+                                puras, flores secas e óleos essenciais terapêuticos, livre de conservantes químicos
+                                agressivos e parabenos.</p>
+                        </div>
+                    </div>
+
+                    <!-- Item FAQ 5 -->
+                    <div class="faq-item">
+                        <button class="faq-question">
+                            <span>Posso fazer encomendas personalizadas para eventos?</span>
+                            <span class="faq-icon"></span>
+                        </button>
+                        <div class="faq-answer">
+                            <p>Com certeza! Desenvolvemos lembrancinhas personalizadas para casamentos, batizados,
+                                aniversários e brindes corporativos. Criamos rótulos especiais e adaptamos os aromas
+                                conforme sua escolha. Recomendamos fazer o pedido com pelo menos 30 dias de
+                                antecedência. Fale conosco no WhatsApp para conversarmos sobre sua ideia!</p>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <!-- ==========================================
+             7. INSTAGRAM SECTION (CTA)
+             ========================================== -->
+        <section class="instagram-section">
+            <div class="container text-center">
+                <div class="insta-icon-wrapper">
+                    <svg viewBox="0 0 24 24" width="48" height="48" fill="none" stroke="currentColor"
+                        stroke-width="1.5">
+                        <rect x="2" y="2" width="20" height="20" rx="5" ry="5" />
+                        <path d="M16 11.37A4 4 0 1 1 12.63 8 4 4 0 0 1 16 11.37zM17.5 6.5h.01" />
+                    </svg>
+                </div>
+                <h2 class="insta-title">Acompanhe nossa produção diária</h2>
+                <p class="insta-text">Compartilhamos dicas de bem-estar, rituais de autocuidado e os bastidores de cada
+                    lote produzido em nosso ateliê.</p>
+
+                <!-- ALTERAR INSTAGRAM AQUI: 
+                     Substitua o link 'https://instagram.com/seuperfil' abaixo pelo link real do seu perfil do Instagram -->
+                <a href="https://www.instagram.com/kamalis.atelier?igsh=bm9lY2dzZ3VyeDd6&utm_source=qr" target="_blank"
+                    rel="noopener noreferrer" class="btn btn-secondary btn-instagram">
+                    Conheça nosso Instagram
+                </a>
+            </div>
+        </section>
+    </main>
+
+    <!-- ==========================================
+         8. RODAPÉ (FOOTER)
+         ========================================== -->
+    <footer id="contato" class="main-footer">
+        <div class="container footer-grid">
+            <!-- Coluna 1: Logo e Descrição -->
+            <div class="footer-col brand-col">
+                <a href="#" class="logo footer-logo">
+                    <span class="logo-text">Atelier</span>
+                    <span class="logo-subtext">Kamali's</span>
+                </a>
+                <p class="footer-desc">Criamos aromas artesanais sofisticados que acolhem sua casa e abraçam sua alma,
+                    proporcionando momentos únicos de bem-estar.</p>
+                <div class="social-links">
+                    <!-- Link do Instagram no Rodapé - ALTERAR AQUI TAMBÉM -->
+                    <a href="https://www.instagram.com/kamalis.atelier?igsh=bm9lY2dzZ3VyeDd6&utm_source=qr"
+                        target="_blank" rel="noopener noreferrer" aria-label="Instagram">
+                        <svg viewBox="0 0 24 24" width="20" height="20" fill="currentColor">
+                            <path
+                                d="M12 2.163c3.204 0 3.584.012 4.85.07 3.252.148 4.771 1.691 4.919 4.919.058 1.265.069 1.645.069 4.849 0 3.205-.012 3.584-.069 4.849-.149 3.225-1.664 4.771-4.919 4.919-1.266.058-1.644.07-4.85.07-3.204 0-3.584-.012-4.849-.07-3.26-.149-4.771-1.699-4.919-4.92-.058-1.265-.07-1.644-.07-4.849 0-3.204.013-3.583.07-4.849.149-3.227 1.664-4.771 4.919-4.919 1.266-.057 1.645-.069 4.849-.069zM12 0C8.741 0 8.333.014 7.053.072 2.695.272.273 2.69.073 7.051.014 8.333 0 8.741 0 12c0 3.259.014 3.668.072 4.948.2 4.358 2.618 6.78 6.98 6.98 1.281.058 1.689.072 4.948.072 3.259 0 3.668-.014 4.948-.072 4.354-.2 6.782-2.618 6.979-6.98.059-1.28.073-1.689.073-4.948 0-3.259-.014-3.667-.072-4.947-.196-4.354-2.617-6.78-6.979-6.98C15.668.014 15.259 0 12 0zm0 5.838a6.162 6.162 0 1 0 0 12.324 6.162 6.162 0 0 0 0-12.324zM12 16a4 4 0 1 1 0-8 4 4 0 0 1 0 8zm6.406-11.845a1.44 1.44 0 1 0 0 2.881 1.44 1.44 0 0 0 0-2.881z" />
+                        </svg>
+                    </a>
+                    <!-- Link do WhatsApp no Rodapé - Gerido dinamicamente ou estático -->
+                    <a href="#" class="btn-whatsapp-cta" aria-label="WhatsApp">
+                        <svg viewBox="0 0 24 24" width="20" height="20" fill="currentColor">
+                            <path
+                                d="M.057 24l1.687-6.163c-1.041-1.804-1.588-3.849-1.587-5.946C.06 5.348 5.397.01 12.008.01c3.202.001 6.212 1.246 8.477 3.514 2.266 2.268 3.507 5.28 3.505 8.484-.004 6.657-5.34 11.997-11.953 11.997-2.005-.001-3.973-.502-5.724-1.455L0 24zm6.59-4.846c1.6.95 3.167 1.464 4.83 1.466 5.513 0 10.002-4.493 10.006-10.01.002-2.673-1.03-5.184-2.909-7.067C16.643 1.66 14.137.625 11.999.625 6.49 10.007c0 5.517 4.49 10.013 9.996 10.013.003 0 .007 0 .01 0l.135-.022 1.054.49c1.238-.822 2.378-1.583 3.654-.954L6.647 19.154z" />
+                        </svg>
+                    </a>
+                </div>
+            </div>
+
+            <!-- Coluna 2: Links Rápidos -->
+            <div class="footer-col links-col">
+                <h3>Navegação</h3>
+                <ul>
+                    <li><a href="#">Início</a></li>
+                    <li><a href="#beneficios">Benefícios</a></li>
+                    <li><a href="#produtos">Produtos</a></li>
+                    <li><a href="#sobre">Sobre Nós</a></li>
+                    <li><a href="#depoimentos">Depoimentos</a></li>
+                    <li><a href="#faq">FAQ</a></li>
+                </ul>
+            </div>
+
+            <!-- Coluna 3: Contatos e Endereço -->
+            <div class="footer-col contact-col">
+                <h3>Fale Conosco</h3>
+                <ul class="contact-list">
+                    <li>
+                        <span class="contact-icon">✉</span>
+                        <a href="mailto:kamalis.atelier@gmail.com">kamalis.atelier@gmail.com</a>
+                    </li>
+                    <li>
+                        <span class="contact-icon">📞</span>
+                        <a href="tel:+5553981030106">(53) 98103-0106</a>
+                    </li>
+                    <li>
+                        <span class="contact-icon">💬</span>
+                        <a href="https://wa.me/5553981030106?text=Ol%C3%A1!%20Gostaria%20de%20tirar%20uma%20d%C3%BAvida%20sobre%20os%20produtos."
+                            target="_blank" rel="noopener noreferrer">WhatsApp: (53) 98103-0106</a>
+                    </li>
+                    <li>
+                        <span class="contact-icon">☉</span>
+                        <span class="address-text">
+                            Ateliêr Kamali's<br>
+                            Rua Ismael Simoes Lopes, 234 - Fragata<br>
+                            Pelotas - RS | CEP: 96030670
+                        </span>
+                    </li>
+                </ul>
+            </div>
+        </div>
+
+        <!-- Direitos Autorais -->
+        <div class="footer-bottom">
+            <div class="container bottom-container"
+                style="display: flex; justify-content: space-between; align-items: center; flex-wrap: wrap; gap: 10px;">
+                <p>&copy; 2026 Atelier Kamali's. Todos os direitos reservados. Feito com carinho para você.</p>
+                <a href="#" id="adminLoginLink" class="admin-link-footer"
+                    style="color: rgba(250, 248, 245, 0.4); font-size: 0.75rem; transition: color 0.3s;">Área do
+                    Proprietário</a>
+            </div>
+        </div>
+    </footer>
+
+    <!-- ==========================================
+         BOTÕES FLUTUANTES (WHATSAPP E VOLTAR AO TOPO)
+         ========================================== -->
+
+    <!-- Botão Flutuante do WhatsApp fixo no canto inferior direito -->
+    <a href="#" class="whatsapp-floating-btn btn-whatsapp-cta" aria-label="Fazer Pedido pelo WhatsApp">
+        <svg viewBox="0 0 24 24" width="30" height="30">
+            <path fill="currentColor"
+                d="M12.031 6.172c-3.181 0-5.767 2.586-5.768 5.766-.001 1.298.432 2.502 1.162 3.473L6.5 17.5l2.174-.919c.95.59 2.072.94 3.279.94 3.181 0 5.767-2.587 5.768-5.766 0-3.181-2.587-5.766-5.69-5.583zm3.433 7.828c-.144.405-.838.748-1.162.795-.29.043-.665.072-1.071-.058-.261-.087-.594-.188-1.013-.376-1.78-.81-2.91-2.619-2.997-2.735-.087-.115-.709-.941-.709-1.794 0-.854.448-1.273.608-1.447.159-.174.347-.217.463-.217h.333c.101 0 .246-.043.376.275.145.347.492 1.187.535 1.274.043.087.072.188.014.304-.058.116-.116.188-.231.318-.116.13-.246.29-.347.391-.116.115-.231.246-.101.463.13.217.579.955 1.245 1.549.854.767 1.577 1.013 1.809 1.129.231.116.362.101.506-.058.145-.159.622-.724.796-.969.174-.246.347-.203.579-.116.231.087 1.476.695 1.737.825.261.13.434.203.492.304.058.101.058.593-.086.998z" />
+        </svg>
+    </a>
+
+    <!-- Botão Voltar ao Topo -->
+    <button class="back-to-top-btn" id="backToTopBtn" aria-label="Voltar ao topo">
+        <svg viewBox="0 0 24 24" width="20" height="20" fill="none" stroke="currentColor" stroke-width="2.5"
+            stroke-linecap="round" stroke-linejoin="round">
+            <polyline points="18 15 12 9 6 15" />
+        </svg>
+    </button>
+
+    <!-- GAVETA DO CARRINHO (CART DRAWER) -->
+    <div class="cart-drawer" id="cartDrawer">
+        <div class="cart-drawer-overlay" id="cartDrawerOverlay"></div>
+        <div class="cart-drawer-content">
+            <div class="cart-drawer-header">
+                <h3>Seu Carrinho</h3>
+                <button class="cart-close-btn" id="cartCloseBtn">&times;</button>
+            </div>
+
+            <!-- Lista de Itens -->
+            <div class="cart-items-container" id="cartItemsContainer">
+                <div class="cart-empty-message">Seu carrinho está vazio.</div>
+            </div>
+
+            <!-- Cálculo de Frete -->
+            <div class="cart-shipping-section">
+                <h4>Simular Frete</h4>
+                <div class="shipping-input-group">
+                    <input type="text" id="shippingCep" placeholder="Digite seu CEP (Ex: 96030-670)" maxlength="9">
+                    <button class="btn btn-secondary btn-sm" id="btnCalculateShipping">Calcular</button>
+                </div>
+                <div id="shippingOptionsContainer" class="shipping-options-container">
+                    <!-- Opções de frete via JS -->
+                </div>
+            </div>
+
+            <!-- Resumo de Valores -->
+            <div class="cart-summary">
+                <div class="summary-row">
+                    <span>Subtotal:</span>
+                    <span id="cartSubtotal">R$ 0,00</span>
+                </div>
+                <div class="summary-row">
+                    <span>Frete:</span>
+                    <span id="cartShipping">R$ 0,00</span>
+                </div>
+                <div class="summary-row total-row">
+                    <span>Total:</span>
+                    <span id="cartTotal">R$ 0,00</span>
+                </div>
+            </div>
+
+            <!-- Ações do Carrinho -->
+            <div class="cart-actions">
+                <button class="btn btn-primary w-100" id="btnCheckout" disabled>Finalizar Compra</button>
+            </div>
+        </div>
+    </div>
+
+    <!-- MODAL DE CHECKOUT -->
+    <div class="modal-checkout" id="checkoutModal">
+        <div class="modal-overlay" id="checkoutModalOverlay"></div>
+        <div class="modal-container">
+            <div class="modal-header">
+                <h3>Finalizar seu Pedido</h3>
+                <button class="modal-close-btn" id="checkoutCloseBtn">&times;</button>
+            </div>
+
+            <div class="modal-body">
+                <form id="checkoutForm">
+                    <!-- Dados Pessoais -->
+                    <div class="form-section">
+                        <h4>1. Dados Pessoais</h4>
+                        <div class="form-group">
+                            <label for="checkoutName">Nome Completo *</label>
+                            <input type="text" id="checkoutName" required placeholder="Seu nome completo">
+                        </div>
+                        <div class="form-row">
+                            <div class="form-group">
+                                <label for="checkoutEmail">E-mail *</label>
+                                <input type="email" id="checkoutEmail" required placeholder="seu.email@exemplo.com">
+                            </div>
+                            <div class="form-group">
+                                <label for="checkoutPhone">Telefone/WhatsApp *</label>
+                                <input type="tel" id="checkoutPhone" required placeholder="(53) 98103-0106">
+                            </div>
+                        </div>
+                    </div>
+
+                    <!-- Endereço de Entrega -->
+                    <div class="form-section">
+                        <h4>2. Endereço de Entrega</h4>
+                        <div class="form-row cep-row">
+                            <div class="form-group">
+                                <label for="checkoutCep">CEP *</label>
+                                <input type="text" id="checkoutCep" required placeholder="96030-670" maxlength="9">
+                            </div>
+                            <div class="form-group align-self-end">
+                                <button type="button" class="btn btn-secondary btn-sm" id="btnLookupAddress">Buscar
+                                    CEP</button>
+                            </div>
+                        </div>
+                        <div class="form-row">
+                            <div class="form-group flex-3">
+                                <label for="checkoutAddress">Endereço Completo (Rua/Av) *</label>
+                                <input type="text" id="checkoutAddress" required placeholder="Rua Ismael Simões Lopes">
+                            </div>
+                            <div class="form-group flex-1">
+                                <label for="checkoutNumber">Número *</label>
+                                <input type="text" id="checkoutNumber" required placeholder="123">
+                            </div>
+                        </div>
+                        <div class="form-row">
+                            <div class="form-group">
+                                <label for="checkoutComplement">Complemento</label>
+                                <input type="text" id="checkoutComplement" placeholder="Apto 402, Bloco B">
+                            </div>
+                            <div class="form-group">
+                                <label for="checkoutNeighborhood">Bairro *</label>
+                                <input type="text" id="checkoutNeighborhood" required placeholder="Fragata">
+                            </div>
+                        </div>
+                        <div class="form-row">
+                            <div class="form-group">
+                                <label for="checkoutCity">Cidade *</label>
+                                <input type="text" id="checkoutCity" required placeholder="Pelotas">
+                            </div>
+                            <div class="form-group">
+                                <label for="checkoutState">Estado (UF) *</label>
+                                <input type="text" id="checkoutState" required placeholder="RS" maxlength="2">
+                            </div>
+                        </div>
+                    </div>
+
+                    <!-- Formas de Pagamento -->
+                    <div class="form-section">
+                        <h4>3. Forma de Pagamento</h4>
+                        <div class="payment-methods">
+                            <label class="payment-option">
+                                <input type="radio" name="paymentMethod" value="pix" checked>
+                                <span class="payment-box">
+                                    <span class="payment-title">PIX (5% de Desconto)</span>
+                                    <span class="payment-desc">Liberação imediata. QR Code gerado na próxima
+                                        tela.</span>
+                                </span>
+                            </label>
+                            <label class="payment-option">
+                                <input type="radio" name="paymentMethod" value="credit_card">
+                                <span class="payment-box">
+                                    <span class="payment-title">Cartão de Crédito</span>
+                                    <span class="payment-desc">Parcele em até 3x sem juros.</span>
+                                </span>
+                            </label>
+                            <label class="payment-option">
+                                <input type="radio" name="paymentMethod" value="debit_card">
+                                <span class="payment-box">
+                                    <span class="payment-title">Cartão de Débito</span>
+                                    <span class="payment-desc">Pagamento à vista via débito online.</span>
+                                </span>
+                            </label>
+                            <label class="payment-option">
+                                <input type="radio" name="paymentMethod" value="mercado_pago">
+                                <span class="payment-box">
+                                    <span class="payment-title">Mercado Pago</span>
+                                    <span class="payment-desc">Use sua conta Mercado Pago ou boleto bancário.</span>
+                                </span>
+                            </label>
+                        </div>
+
+                        <!-- Campos específicos de cartão (simulado) -->
+                        <div class="card-details-fields" id="cardDetailsFields" style="display: none;">
+                            <div class="form-group">
+                                <label for="cardNum">Número do Cartão</label>
+                                <input type="text" id="cardNum" placeholder="0000 0000 0000 0000">
+                            </div>
+                            <div class="form-row">
+                                <div class="form-group">
+                                    <label for="cardExpiry">Validade</label>
+                                    <input type="text" id="cardExpiry" placeholder="MM/AA">
+                                </div>
+                                <div class="form-group">
+                                    <label for="cardCvv">CVV</label>
+                                    <input type="text" id="cardCvv" placeholder="123">
+                                </div>
+                            </div>
+                            <div class="form-group">
+                                <label for="cardHolder">Nome no Cartão</label>
+                                <input type="text" id="cardHolder" placeholder="NOME DO TITULAR">
+                            </div>
+                        </div>
+                    </div>
+
+                    <div class="checkout-footer-summary">
+                        <div class="summary-total-large">
+                            <span>Valor a pagar:</span>
+                            <strong id="checkoutTotalValue">R$ 0,00</strong>
+                        </div>
+                        <button type="submit" class="btn btn-primary" id="btnPlaceOrder">Confirmar Pedido</button>
+                    </div>
+                </form>
+            </div>
+        </div>
+    </div>
+
+    <!-- MODAL DE SUCESSO DO PEDIDO -->
+    <div class="modal-checkout" id="successModal">
+        <div class="modal-overlay" id="successModalOverlay"></div>
+        <div class="modal-container text-center">
+            <div class="modal-body success-body">
+                <div class="success-icon">✓</div>
+                <h2>Pedido Recebido com Sucesso!</h2>
+                <p class="order-code-display">Seu pedido é o <strong id="successOrderCode">#PED-123456</strong></p>
+
+                <div class="payment-instructions" id="paymentInstructions">
+                    <!-- Dinâmico dependendo da forma de pagamento -->
+                </div>
+
+                <p class="success-notice">Um resumo do seu pedido também foi preparado. Você pode notificar a Ana pelo
+                    WhatsApp para agilizar sua entrega:</p>
+
+                <button class="btn btn-primary btn-whatsapp-success" id="btnWhatsappSuccess">
+                    Notificar pelo WhatsApp
+                </button>
+
+                <button class="btn btn-secondary w-100" id="btnSuccessClose" style="margin-top: 10px;">
+                    Voltar ao Site
+                </button>
+            </div>
+        </div>
+    </div>
+
+    <!-- MODAL DA ÁREA ADMINISTRATIVA -->
+    <div class="modal-checkout admin-modal" id="adminModal">
+        <div class="modal-overlay" id="adminModalOverlay"></div>
+        <div class="modal-container modal-lg">
+            <div class="modal-header">
+                <h3>Painel do Proprietário - Pedidos</h3>
+                <div class="admin-header-controls">
+                    <span class="admin-user-tag" id="adminUserTag">Carregando...</span>
+                    <button class="btn btn-secondary btn-sm" id="btnAdminLogout">Sair</button>
+                    <button class="modal-close-btn" id="adminCloseBtn">&times;</button>
+                </div>
+            </div>
+
+            <div class="modal-body admin-body">
+                <!-- Login Form se não autenticado -->
+                <div class="admin-login-container" id="adminLoginContainer">
+                    <form id="adminLoginForm">
+                        <div class="form-group">
+                            <label for="adminEmail">Usuário ou E-mail</label>
+                            <input type="text" id="adminEmail" required placeholder="admin">
+                        </div>
+                        <div class="form-group">
+                            <label for="adminPassword">Senha</label>
+                            <input type="password" id="adminPassword" required placeholder="••••••••">
+                        </div>
+                        <button type="submit" class="btn btn-primary w-100">Entrar no Painel</button>
+                        <p class="login-tip">Dica de Teste: Usuário "admin", Senha "admin123"</p>
+                    </form>
+                </div>
+
+                <!-- Lista de Pedidos se autenticado -->
+                <div class="admin-dashboard" id="adminDashboard" style="display: none;">
+                    <div class="admin-stats">
+                        <div class="stat-card">
+                            <span class="stat-title">Total de Pedidos</span>
+                            <span class="stat-value" id="statTotalOrders">0</span>
+                        </div>
+                        <div class="stat-card">
+                            <span class="stat-title">Faturamento</span>
+                            <span class="stat-value" id="statTotalSales">R$ 0,00</span>
+                        </div>
+                    </div>
+
+                    <div class="admin-table-container">
+                        <table class="admin-orders-table">
+                            <thead>
+                                <tr>
+                                    <th>Código</th>
+                                    <th>Data</th>
+                                    <th>Cliente</th>
+                                    <th>Produtos</th>
+                                    <th>Frete</th>
+                                    <th>Total</th>
+                                    <th>Status</th>
+                                </tr>
+                            </thead>
+                            <tbody id="adminOrdersTableBody">
+                                <!-- Linhas preenchidas via JS -->
+                            </tbody>
+                        </table>
+                        <div class="admin-empty-orders" id="adminEmptyOrders" style="display: none;">
+                            Nenhum pedido recebido até o momento.
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </div>
+
+    <!-- Banco de Dados e Autenticação -->
+    <script src="js/database.js"></script>
+    <!-- JavaScript Principal -->
+    <script src="js/script.js"></script>
+</body>
+
+</html>
